@@ -1,20 +1,20 @@
 {
-  "name": "opacus",
-  "package": "opacus",
-  "version": "1.0.0",
-  "title": "مكتبة opacus — مكتبة benchmarks للغة APL للغة APL",
-  "description": "مكتبة benchmarks للغة APL. كلمات عربية للغة APL تلف حزمة benchmarks.",
-  "entry": "opacus_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "opacus"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "opacus"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-opacus"
+ "name": "opacus",
+ "package": "opacus",
+ "version": "1.0.0",
+ "title": "مكتبة opacus للغة APL",
+ "description": "مكتبة benchmarks للغة APL. كلمات عربية للغة APL تلف حزمة benchmarks.",
+ "entry": "opacus_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "opacus"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "opacus"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-opacus"
 }
