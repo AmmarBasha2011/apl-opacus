@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة opacus للغة APL
 
 مكتبة benchmarks للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `benchmarks`.
